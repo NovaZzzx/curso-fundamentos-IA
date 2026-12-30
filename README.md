@@ -2,7 +2,7 @@
 
 Atividades do curso do **SENAI São Paulo** (Escola SENAI "Roberto Simonsen"), com 40 horas, realizado de 18/11/2026 a 11/12/2026.
 
-**Autores:** Danilo Andrade Santos e Victor Silva Souza
+**Autores:** Danilo Andrade Santos e Victor Silva
 
 ## Atividades
 
